@@ -1,3 +1,4 @@
+---@version 1.0
 ---@meta vectic
 
 ---@class Vectic
@@ -13,8 +14,7 @@ Vectic.new = function(x, y)
   return v
 end
 
----@alias VecticOperation<OUT> fun(a:number|Vectic,b:number|Vectic):OUT
----@type VecticOperation<Vectic>
+---@type VecticOperation<Vectic> fun(a:number|Vectic,b:number|Vectic):OUT
 function Vectic.__mod(a, b)
   a, b = Vectic.twoVec(a, b)
   return Vectic.new(a.x % b.x, a.y % b.y)
@@ -109,8 +109,7 @@ function Vectic.dist(a, b)
   return math.sqrt(a.dist2(a, b))
 end
 
----@alias VecticFunction<OUT> fun(a:Vectic):OUT
----@type VecticFunction<Vectic>
+---@type VecticFunction<Vectic> fun(a:Vectic):OUT
 function Vectic.floor(a) return a.floordiv(a, 1) end
 
 ---@type VecticFunction<number>
