@@ -1,9 +1,9 @@
--- title:   game title
--- author:  game developer, email, etc.
--- desc:    short description
--- site:    website link
--- license: MIT License (change this to your license of choice)
--- version: 0.1
+-- title:   sidonin
+-- author:  rodigu
+-- desc:    mecha battle game
+-- site:    rodigu.github.io
+-- license: MIT License
+-- version: b0.0
 -- script:  lua
 
 t=0
@@ -62,4 +62,3 @@ end
 -- <PALETTE>
 -- 000:1a1c2c5d275db13e53ef7d57ffcd75a7f07038b76425717929366f3b5dc941a6f673eff7f4f4f494b0c2566c86333c57
 -- </PALETTE>
-
