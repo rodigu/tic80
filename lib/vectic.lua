@@ -7,7 +7,7 @@
 local Vectic = {}
 Vectic.__index = Vectic
 
----@type fun(a?:number,b?:number): Vectic
+---@type fun(a:number,b:number): Vectic
 --- create new vector
 Vectic.new = function(x, y)
   local v = { x = x or 0, y = y or 0 }

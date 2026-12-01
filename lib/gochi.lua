@@ -1,3 +1,7 @@
+---@version 0.1
+
+---@meta Gochi
+
 ---@class Gochi
 Gochi={}
 
